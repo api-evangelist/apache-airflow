@@ -72,24 +72,14 @@ Apache Airflow is an open-source platform to programmatically author, schedule, 
 
 Everything profiled for Apache Airflow is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apache-airflow/](https://apis.io/providers/apache-airflow/)** — or go straight to one of the APIs or properties below.
 
-### APIs (30)
+### APIs (36)
 
 - [Apache Airflow Experimental API (Deprecated)](https://apis.io/apis/apache-airflow/apache-airflow-experimental-api/) — The experimental API that preceded the stable REST API. This is deprecated and should not be used for new implementations.
-- [Apache Airflow Config API](https://apis.io/apis/apache-airflow/apache-airflow-config-api/) — The Config API from Apache Airflow — 1 operation(s) for config.
-- [Apache Airflow Connection API](https://apis.io/apis/apache-airflow/apache-airflow-connection-api/) — The Connection API from Apache Airflow — 3 operation(s) for connection.
-- [Apache Airflow DAG API](https://apis.io/apis/apache-airflow/apache-airflow-dag-api/) — The DAG API from Apache Airflow — 8 operation(s) for dag.
-- [Apache Airflow DagWarning API](https://apis.io/apis/apache-airflow/apache-airflow-dagwarning-api/) — The DagWarning API from Apache Airflow — 1 operation(s) for dagwarning.
 - [Apache Airflow Dataset API](https://apis.io/apis/apache-airflow/apache-airflow-dataset-api/) — The Dataset API from Apache Airflow — 4 operation(s) for dataset.
 - [Apache Airflow Monitoring API](https://apis.io/apis/apache-airflow/apache-airflow-monitoring-api/) — The Monitoring API from Apache Airflow — 2 operation(s) for monitoring.
 - [Apache Airflow Permission API](https://apis.io/apis/apache-airflow/apache-airflow-permission-api/) — The Permission API from Apache Airflow — 1 operation(s) for permission.
-- [Apache Airflow Plugin API](https://apis.io/apis/apache-airflow/apache-airflow-plugin-api/) — The Plugin API from Apache Airflow — 1 operation(s) for plugin.
-- [Apache Airflow Pool API](https://apis.io/apis/apache-airflow/apache-airflow-pool-api/) — The Pool API from Apache Airflow — 2 operation(s) for pool.
-- [Apache Airflow Provider API](https://apis.io/apis/apache-airflow/apache-airflow-provider-api/) — The Provider API from Apache Airflow — 1 operation(s) for provider.
 - [Apache Airflow Role API](https://apis.io/apis/apache-airflow/apache-airflow-role-api/) — The Role API from Apache Airflow — 2 operation(s) for role.
 - [Apache Airflow User API](https://apis.io/apis/apache-airflow/apache-airflow-user-api/) — The User API from Apache Airflow — 2 operation(s) for user.
-- [Apache Airflow Variable API](https://apis.io/apis/apache-airflow/apache-airflow-variable-api/) — The Variable API from Apache Airflow — 2 operation(s) for variable.
-- [Apache Airflow XCom API](https://apis.io/apis/apache-airflow/apache-airflow-xcom-api/) — The XCom API from Apache Airflow — 2 operation(s) for xcom.
-- [Apache Airflow DAG Run API](https://apis.io/apis/apache-airflow/apache-airflow-dag-run-api/) — The DAG Run API from Apache Airflow — 6 operation(s) for dag run.
 - [Apache Airflow Event Log API](https://apis.io/apis/apache-airflow/apache-airflow-event-log-api/) — The Event Log API from Apache Airflow — 2 operation(s) for event log.
 - [Apache Airflow Import Error API](https://apis.io/apis/apache-airflow/apache-airflow-import-error-api/) — The Import Error API from Apache Airflow — 2 operation(s) for import error.
 - [Apache Airflow Task Instance API](https://apis.io/apis/apache-airflow/apache-airflow-task-instance-api/) — The Task Instance API from Apache Airflow — 9 operation(s) for task instance.
@@ -104,6 +94,22 @@ Everything profiled for Apache Airflow is published on APIs.io rather than in th
 - [Apache Airflow Monitor API](https://apis.io/apis/apache-airflow/apache-airflow-monitor-api/) — The Monitor API from Apache Airflow — 1 operation(s) for monitor.
 - [Apache Airflow Task API](https://apis.io/apis/apache-airflow/apache-airflow-task-api/) — The Task API from Apache Airflow — 2 operation(s) for task.
 - [Apache Airflow Version API](https://apis.io/apis/apache-airflow/apache-airflow-version-api/) — The Version API from Apache Airflow — 1 operation(s) for version.
+- [Apache Airflow Asset State Store API](https://apis.io/apis/apache-airflow/apache-airflow-asset-state-store-api/) — The Asset State Store API from Apache Airflow — 2 operation(s) for asset state store.
+- [Apache Airflow Experimental API](https://apis.io/apis/apache-airflow/apache-airflow-experimental-api/) — The experimental API from Apache Airflow — 1 operation(s) for experimental.
+- [Apache Airflow Extra Links API](https://apis.io/apis/apache-airflow/apache-airflow-extra-links-api/) — The Extra Links API from Apache Airflow — 1 operation(s) for extra links.
+- [Apache Airflow Task State Store API](https://apis.io/apis/apache-airflow/apache-airflow-task-state-store-api/) — The Task State Store API from Apache Airflow — 2 operation(s) for task state store.
+- [Apache Airflow Dag Bundle API](https://apis.io/apis/apache-airflow/apache-airflow-dag-bundle-api/) — The Dag Bundle API from Apache Airflow, for dag bundle.
+- [Apache Airflow Trigger API](https://apis.io/apis/apache-airflow/apache-airflow-trigger-api/) — The Trigger API from Apache Airflow, for trigger.
+- [Apache Airflow Config API](https://apis.io/apis/apache-airflow/apache-airflow-config-api/) — The Config API from Apache Airflow, for config.
+- [Apache Airflow Connection API](https://apis.io/apis/apache-airflow/apache-airflow-connection-api/) — The Connection API from Apache Airflow, for connection.
+- [Apache Airflow DAG API](https://apis.io/apis/apache-airflow/apache-airflow-dag-api/) — The DAG API from Apache Airflow, for dag.
+- [Apache Airflow DAG Run API](https://apis.io/apis/apache-airflow/apache-airflow-dag-run-api/) — The DAG Run API from Apache Airflow, for dag run.
+- [Apache Airflow Dag Warning API](https://apis.io/apis/apache-airflow/apache-airflow-dagwarning-api/) — The DagWarning API from Apache Airflow, for dagwarning.
+- [Apache Airflow Plugin API](https://apis.io/apis/apache-airflow/apache-airflow-plugin-api/) — The Plugin API from Apache Airflow, for plugin.
+- [Apache Airflow Pool API](https://apis.io/apis/apache-airflow/apache-airflow-pool-api/) — The Pool API from Apache Airflow, for pool.
+- [Apache Airflow Provider API](https://apis.io/apis/apache-airflow/apache-airflow-provider-api/) — The Provider API from Apache Airflow, for provider.
+- [Apache Airflow Variable API](https://apis.io/apis/apache-airflow/apache-airflow-variable-api/) — The Variable API from Apache Airflow, for variable.
+- [Apache Airflow X Com API](https://apis.io/apis/apache-airflow/apache-airflow-xcom-api/) — The XCom API from Apache Airflow, for xcom.
 
 ### Published properties
 
@@ -139,36 +145,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Apache Airflow Agentic Access](https://apis.io/agentic-access/apache-airflow/apache-airflow-agentic-access/)
 
-#### JSON Schema (84)
+#### JSON Schema (175)
 
 The data models the API reads and writes.
 
-- [Action](https://apis.io/schemas/apache-airflow/openapi.yaml-action/)
-- [ActionCollection](https://apis.io/schemas/apache-airflow/openapi.yaml-action-collection/)
-- [ActionResource](https://apis.io/schemas/apache-airflow/openapi.yaml-action-resource/)
-- [BasicDAGRun](https://apis.io/schemas/apache-airflow/openapi.yaml-basic-dag-run/)
-- [ClassReference](https://apis.io/schemas/apache-airflow/openapi.yaml-class-reference/)
-- [ClearDagRun](https://apis.io/schemas/apache-airflow/openapi.yaml-clear-dag-run/)
-- [ClearTaskInstances](https://apis.io/schemas/apache-airflow/openapi.yaml-clear-task-instances/)
-- [CollectionInfo](https://apis.io/schemas/apache-airflow/openapi.yaml-collection-info/)
-- [Color](https://apis.io/schemas/apache-airflow/openapi.yaml-color/)
-- [Config](https://apis.io/schemas/apache-airflow/openapi.yaml-config/)
-- [ConfigOption](https://apis.io/schemas/apache-airflow/openapi.yaml-config-option/)
-- [ConfigSection](https://apis.io/schemas/apache-airflow/openapi.yaml-config-section/)
-- [Connection](https://apis.io/schemas/apache-airflow/openapi.yaml-connection/)
-- [ConnectionCollection](https://apis.io/schemas/apache-airflow/openapi.yaml-connection-collection/)
-- [ConnectionCollectionItem](https://apis.io/schemas/apache-airflow/openapi.yaml-connection-collection-item/)
-- [ConnectionTest](https://apis.io/schemas/apache-airflow/openapi.yaml-connection-test/)
-- [CronExpression](https://apis.io/schemas/apache-airflow/openapi.yaml-cron-expression/)
-- [DAG](https://apis.io/schemas/apache-airflow/openapi.yaml-dag/)
-- [DAGCollection](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-collection/)
-- [DAGDetail](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-detail/)
-- [DAGRun](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-run/)
-- [DAGRunCollection](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-run-collection/)
-- [DagScheduleDatasetReference](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-schedule-dataset-reference/)
-- [DagState](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-state/)
-- [DagWarning](https://apis.io/schemas/apache-airflow/openapi.yaml-dag-warning/)
-- …and 59 more published on APIs.io
+- [ActionCollection](https://apis.io/schemas/apache-airflow/apache-airflow-action-collection/)
+- [AssetEventResponse](https://apis.io/schemas/apache-airflow/apache-airflow-asset-event-response/)
+- [AssetResponse](https://apis.io/schemas/apache-airflow/apache-airflow-asset-response/)
+- [AssetStateStoreBody](https://apis.io/schemas/apache-airflow/apache-airflow-asset-state-store-body/)
+- [AssetStateStoreCollectionResponse](https://apis.io/schemas/apache-airflow/apache-airflow-asset-state-store-collection-response/)
+- [AssetStateStoreResponse](https://apis.io/schemas/apache-airflow/apache-airflow-asset-state-store-response/)
+- [AsyncConnectionTestResponse](https://apis.io/schemas/apache-airflow/apache-airflow-async-connection-test-response/)
+- [BackfillCollectionResponse](https://apis.io/schemas/apache-airflow/apache-airflow-backfill-collection-response/)
+- [BackfillPostBody](https://apis.io/schemas/apache-airflow/apache-airflow-backfill-post-body/)
+- [BackfillResponse](https://apis.io/schemas/apache-airflow/apache-airflow-backfill-response/)
+- [BulkBody[PoolBody]](https://apis.io/schemas/apache-airflow/apache-airflow-bulk-body-pool-body/)
+- [BulkBody[VariableBody]](https://apis.io/schemas/apache-airflow/apache-airflow-bulk-body-variable-body/)
+- [BulkDAGRunClearBody](https://apis.io/schemas/apache-airflow/apache-airflow-bulk-dagrun-clear-body/)
+- [BulkResponse](https://apis.io/schemas/apache-airflow/apache-airflow-bulk-response/)
+- [ClearTaskInstances](https://apis.io/schemas/apache-airflow/apache-airflow-clear-task-instances/)
+- [CollectionInfo](https://apis.io/schemas/apache-airflow/apache-airflow-collection-info/)
+- [Config](https://apis.io/schemas/apache-airflow/apache-airflow-config/)
+- [Config](https://apis.io/schemas/apache-airflow/apache-airflow-config-2/)
+- [Connection](https://apis.io/schemas/apache-airflow/apache-airflow-connection/)
+- [ConnectionBody](https://apis.io/schemas/apache-airflow/apache-airflow-connection-body/)
+- [ConnectionResponse](https://apis.io/schemas/apache-airflow/apache-airflow-connection-response/)
+- [ConnectionTestRequestBody](https://apis.io/schemas/apache-airflow/apache-airflow-connection-test-request-body/)
+- [CreateAssetEventsBody](https://apis.io/schemas/apache-airflow/apache-airflow-create-asset-events-body/)
+- [DAG](https://apis.io/schemas/apache-airflow/apache-airflow-dag/)
+- [DagStatsCollectionResponse](https://apis.io/schemas/apache-airflow/apache-airflow-dag-stats-collection-response/)
+- …and 150 more published on APIs.io
 
 #### JSON Structure (84)
 
@@ -281,11 +287,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Apache Airflow Openapi Overlay](https://apis.io/overlays/apache-airflow/apache-airflow-openapi-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Apache Airflow — jsonschema rules](https://apis.io/rules/apache-airflow/apache-airflow-jsonschema-spectral-rules/)
+- [Apache Airflow API Rules](https://apis.io/rules/apache-airflow/apache-airflow-rules/)
 - [Apache Airflow API Rules](https://apis.io/rules/apache-airflow/apache-airflow-spectral-rules/)
 
 #### Security (3)
@@ -295,6 +302,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Apache Airflow Authentication](https://apis.io/security/apache-airflow/apache-airflow-authentication/)
 - [Apache Airflow Domain Security](https://apis.io/security/apache-airflow/apache-airflow-domain-security/)
 - [Apache Airflow Vulnerability Disclosure](https://apis.io/security/apache-airflow/apache-airflow-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Apache Airflow Scopes](https://apis.io/scopes/apache-airflow/apache-airflow-scopes/)
 
 #### Plans and pricing (1)
 
@@ -319,13 +332,15 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://airflow.apache.org/)
-- [Documentation](https://airflow.apache.org/)
+- [Documentation](https://docs.docker.com/)
 - [Getting started](https://airflow.apache.org/docs/apache-airflow/stable/start.html)
 - [Support](https://airflow.apache.org/community/)
 - [Changelog](https://airflow.apache.org/docs/apache-airflow/stable/release_notes.html)
 - [Blog](https://airflow.apache.org/blog/)
 - [Security](https://airflow.apache.org/docs/apache-airflow/stable/security/)
+- [Privacy policy](https://privacy.apache.org/policies/privacy-policy-public.html)
 - [GitHub](https://github.com/apache)
+- [Status](https://status.apache.org/)
 
 ## API Evangelist rating
 
